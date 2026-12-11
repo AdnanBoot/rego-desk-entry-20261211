@@ -1,8 +1,8 @@
 # spec-rego Desk Entry
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/desk-spec-rego-20261211)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![make.fun referral](https://img.shields.io/badge/make.fun-referral-green)](https://make.fun/?ref=26nwh9gf)
+![make.fun campaign](https://make.fun/badge/desk-spec-rego-20261211.svg)
+![rank](https://make.fun/badge/desk-spec-rego-20261211/AdnanBoot/rego-desk-entry-20261211/rank.svg)
+![reward](https://make.fun/badge/desk-spec-rego-20261211/AdnanBoot/rego-desk-entry-20261211/reward.svg)
 
 This repository is an entry for the **spec-rego** desk round (Rego in JavaScript) on [make.fun](https://make.fun/bounty/desk-spec-rego-20261211).
 
